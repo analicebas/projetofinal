@@ -17,14 +17,9 @@ CREATE TABLE usuarios (
 );
 
 INSERT INTO unidades (nome, cidade) VALUES
-('SENAI Campus da Indústria', 'Curitiba'),
-('SENAI Boqueirão', 'Curitiba'),
-('SENAI Portão', 'Curitiba'),
-('SENAI Celso Charuri', 'Curitiba'),
-('SENAI Campo Largo', 'Campo Largo'),
-('SENAI Colombo', 'Colombo'),
-('SENAI Paranaguá', 'Paranaguá'),
-('SENAI Rio Negro', 'Rio Negro'),
-('SENAI São José dos Pinhais', 'São José dos Pinhais'),
-('SENAI Pinhais', 'Pinhais'),
+('SENAI Campus da Indústria', 'Curitiba'), ('SENAI Boqueirão', 'Curitiba'),
+('SENAI Portão', 'Curitiba'), ('SENAI Celso Charuri', 'Curitiba'),
+('SENAI Campo Largo', 'Campo Largo'), ('SENAI Colombo', 'Colombo'),
+('SENAI Paranaguá', 'Paranaguá'), ('SENAI Rio Negro', 'Rio Negro'),
+('SENAI São José dos Pinhais', 'São José dos Pinhais'), ('SENAI Pinhais', 'Pinhais'),
 ('SENAI Rio Branco do Sul', 'Rio Branco do Sul');
