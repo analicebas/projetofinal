@@ -103,10 +103,11 @@ Utilizaremos MySQL para armazenar e organizar as informações do sistema.
 
 | Integrante | Responsabilidade inicial |
 |---|---|
-| Ana Luiza | Interface e páginas do aluno. |
+| Ana Luiza | Desenvolvimento e funcionalidades PHP. |
 | Hellvig | Desenvolvimento e funcionalidades PHP. |
-| Sebastian | Banco de dados e integração. |
-| Nathaly | Área administrativa, documentação e testes. |
+| Sebastian | Banco de dados e integração + cinco (5) arquivos de Desenvolvimento e funcionalidades PHP. |
+| Nathaly | CSS + JavaScript. |
+| TODOS| Teste do Sistema. |
 
 Todos participarão da integração, revisão e apresentação do projeto.
 
