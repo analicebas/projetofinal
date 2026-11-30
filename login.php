@@ -32,3 +32,37 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $mensagem = 'E-mail ou senha incorretos.';
     }
 }
+
+?>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | GP 8</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <main class="cartao">
+        <h1>Entrar</h1>
+
+        <?php if ($mensagem != ''): ?>
+            <p class="mensagem"><?= $mensagem ?></p>
+        <?php endif; ?>
+
+        <form method="POST">
+            <label>E-mail</label>
+            <input type="email" name="email">
+
+            <label>Senha</label>
+            <input type="password" name="senha">
+
+            <button type="submit" class="botao">Entrar</button>
+        </form>
+
+        <p>Não tem conta? <a href="cadastro.php">Cadastre-se</a></p>
+    </main>
+
+</body>
+</html>
