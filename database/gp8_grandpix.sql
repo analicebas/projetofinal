@@ -1,3 +1,5 @@
+--Sebastian--
+
 CREATE DATABASE gp8_grandprix;
 
 USE gp8_grandprix;
