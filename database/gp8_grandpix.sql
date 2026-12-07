@@ -22,6 +22,19 @@ CREATE TABLE usuarios (
     criado_em DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE eventos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(150) NOT NULL,
+    descricao TEXT,
+    ano INT NOT NULL,
+    data_inicio DATE NOT NULL,
+    data_fim DATE NOT NULL,
+    ativo INT DEFAULT 1,
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+
+
 INSERT INTO unidades (nome, cidade) VALUES
 ('SENAI Campus da Indústria', 'Curitiba'),('SENAI Boqueirão', 'Curitiba'),
 ('SENAI Portão', 'Curitiba'),('SENAI Celso Charuri', 'Curitiba'),
