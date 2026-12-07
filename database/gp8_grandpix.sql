@@ -77,7 +77,26 @@ CREATE TABLE arquivos (
     FOREIGN KEY (proposta_id) REFERENCES propostas(id)
 );
 
+CREATE TABLE notificacoes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario_id INT NOT NULL,
+    titulo VARCHAR(150) NOT NULL,
+    mensagem TEXT NOT NULL,
+    lida INT DEFAULT 0,
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
+);
 
+CREATE TABLE historico_status (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    proposta_id INT NOT NULL,
+    usuario_id INT NOT NULL,
+    status_anterior VARCHAR(20),
+    status_novo VARCHAR(20) NOT NULL,
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (proposta_id) REFERENCES propostas(id),
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
+);
 
 INSERT INTO unidades (nome, cidade) VALUES
 ('SENAI Campus da Indústria', 'Curitiba'),('SENAI Boqueirão', 'Curitiba'),
