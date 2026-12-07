@@ -56,6 +56,27 @@ CREATE TABLE etapas (
     FOREIGN KEY (evento_id) REFERENCES eventos(id)
 );
 
+CREATE TABLE propostas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    demanda_id INT NOT NULL,
+    usuario_id INT NOT NULL,
+    titulo VARCHAR(150) NOT NULL,
+    descricao TEXT NOT NULL,
+    status VARCHAR(20) DEFAULT 'enviada',
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (demanda_id) REFERENCES demandas(id),
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
+);
+
+CREATE TABLE arquivos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    proposta_id INT NOT NULL,
+    nome_original VARCHAR(255) NOT NULL,
+    caminho VARCHAR(255) NOT NULL,
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (proposta_id) REFERENCES propostas(id)
+);
+
 
 
 INSERT INTO unidades (nome, cidade) VALUES
