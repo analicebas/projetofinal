@@ -33,6 +33,29 @@ CREATE TABLE eventos (
     criado_em DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE demandas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    evento_id INT NOT NULL,
+    unidade_id INT,
+    titulo VARCHAR(150) NOT NULL,
+    descricao TEXT NOT NULL,
+    requisitos TEXT,
+    status VARCHAR(20) DEFAULT 'aberta',
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (evento_id) REFERENCES eventos(id),
+    FOREIGN KEY (unidade_id) REFERENCES unidades(id)
+);
+
+CREATE TABLE etapas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    evento_id INT NOT NULL,
+    nome VARCHAR(100) NOT NULL,
+    data_inicio DATE NOT NULL,
+    data_fim DATE NOT NULL,
+    criado_em DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (evento_id) REFERENCES eventos(id)
+);
+
 
 
 INSERT INTO unidades (nome, cidade) VALUES
